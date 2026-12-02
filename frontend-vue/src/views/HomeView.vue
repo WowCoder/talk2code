@@ -33,7 +33,7 @@ function onSelectExample(example: string) {
 
 <style scoped>
 .home-page {
-  min-height: 100vh;
+  flex: 1;
   display: flex;
   flex-direction: column;
   background: var(--surface);

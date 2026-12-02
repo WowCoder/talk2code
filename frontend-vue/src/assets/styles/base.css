@@ -29,6 +29,22 @@ body {
   -moz-osx-font-smoothing: grayscale;
 }
 
+/* 应用骨架：纵向 flex 撑满视口，让页脚能贴底而不是紧跟内容。
+ * 页面根节点改为 flex: 1 后可获得剩余高度：内容短时填满（页脚贴底、无滚动条），
+ * 内容长时按 min-height: auto 正常撑开（照常滚动）。 */
+#app {
+  display: flex;
+  flex-direction: column;
+  min-height: 100dvh;
+}
+
+.app-main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+}
+
 a {
   color: inherit;
   text-decoration: none;

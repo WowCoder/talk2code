@@ -146,7 +146,7 @@ onMounted(load)
 </script>
 
 <style scoped>
-.author-page { min-height: 100vh; background: var(--bg); padding-bottom: 80px; }
+.author-page { flex: 1; background: var(--bg); padding-bottom: 48px; }
 .back { display: inline-block; margin-bottom: 14px; font-size: 13px; color: var(--muted); text-decoration: none; }
 .back:hover { color: var(--accent); }
 

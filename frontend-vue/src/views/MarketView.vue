@@ -6,11 +6,9 @@
     <AppNav />
 
     <main class="market-main">
-      <!-- Hero：一句副标题说明「这里的东西怎么来的」，比空喊 slogan 有说服力 -->
       <header class="market-hero">
         <span class="hero-eyebrow">CREATIVE MARKET</span>
         <h1 class="market-title">大家做出来的应用</h1>
-        <p class="hero-sub">每一件都来自一次真实的需求 · 作者说公开才算数</p>
       </header>
 
       <div class="cats">
@@ -179,14 +177,14 @@ watch([sort, week, category], load)
 
 <style scoped>
 .market-page {
-  min-height: 100vh;
+  flex: 1;
   background: var(--bg);
 }
 
 .market-main {
   max-width: 1080px;
   margin: 0 auto;
-  padding: 28px 24px 80px;
+  padding: 28px 24px 48px;
 }
 
 /* ===== Hero ===== */
@@ -209,14 +207,8 @@ watch([sort, week, category], load)
   font-size: 30px;
   font-weight: 700;
   color: var(--fg);
-  margin: 0 0 10px;
-  letter-spacing: -0.01em;
-}
-
-.hero-sub {
-  font-size: 13.5px;
-  color: var(--muted);
   margin: 0;
+  letter-spacing: -0.01em;
 }
 
 /* ===== 分类 chips（active 红底白字）===== */

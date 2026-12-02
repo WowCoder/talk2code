@@ -132,7 +132,7 @@ function switchAccount() {
 
 <style scoped>
 .login-page {
-  min-height: 100vh;
+  flex: 1;
   display: flex;
   background: var(--bg);
 }

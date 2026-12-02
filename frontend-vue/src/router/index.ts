@@ -9,7 +9,8 @@ const router = createRouter({
       path: '/login',
       name: 'Login',
       component: () => import('@/views/LoginView.vue'),
-      meta: { requiresAuth: false },
+      // 登录/注册是极简关卡页：页脚只留备案号一行，不显示品牌与外链
+      meta: { requiresAuth: false, footer: 'minimal' },
     },
     {
       path: '/',
@@ -23,7 +24,8 @@ const router = createRouter({
       path: '/detail/:slug',
       name: 'Detail',
       component: () => import('@/views/DetailView.vue'),
-      meta: { requiresAuth: true },
+      // 全屏工作台：三栏各自内部滚动，不挂页脚
+      meta: { requiresAuth: true, footer: false },
     },
     {
       // 创意市集：免登录可逛。匿名访客能看见作品、能点赞（第 3 次互动才引导注册），

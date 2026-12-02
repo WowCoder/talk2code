@@ -277,9 +277,9 @@ onMounted(load)
 
 <style scoped>
 .detail-page {
-  min-height: 100vh;
+  flex: 1;
   background: var(--bg);
-  padding-bottom: 80px;
+  padding-bottom: 48px;
 }
 
 .back {

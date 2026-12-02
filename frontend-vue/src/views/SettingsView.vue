@@ -27,7 +27,7 @@ const activeSection = ref('profile')
 
 <style scoped>
 .settings-page {
-  min-height: 100vh;
+  flex: 1;
   background: var(--bg);
 }
 
